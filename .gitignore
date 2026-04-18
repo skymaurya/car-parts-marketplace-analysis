@@ -1,0 +1,10 @@
+
+.DS_Store
+Thumbs.db
+
+~$*.xlsx
+
+*.csv
+*.xlsx
+
+*.hyper
