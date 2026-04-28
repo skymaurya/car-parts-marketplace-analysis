@@ -122,7 +122,7 @@ These limitations may impact the completeness of insights and should be addresse
 * High compatibility parts
 * Identification of market opportunities
 
-![Preview](Tableau/dashboard/Market_Dash.png)
+![Preview](Tableau/dashboard/Demand_Dash.png)
 
 ---
 
