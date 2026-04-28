@@ -133,8 +133,8 @@ This document focuses only on the **data preparation stage**.
 
 For further details:
 
-* 👉 SQL Analysis → refer to **SQL README**
-* 👉 Final insights & dashboards → refer to **Main Project README**
+* 👉 SQL Analysis → refer to [📄 SQL Analysis → ](SQL/sql_analysis_readme.md)
+* 👉 Final insights & dashboards → refer to [📄 Main README FILE → ](README.MD)
 
 ---
 
