@@ -78,8 +78,10 @@ The goal was to transform structured data into meaningful insights that explain 
 ## 📎 Note
 
 This document provides a focused view of the SQL analysis stage.
-For detailed data cleaning steps, refer to the [📄 Excel Stage → ](Excel/excel_analysis_readme.md).
+For detailed data cleaning steps, refer to the 
+* [📄 Excel Stage → ](Excel/excel_analysis_readme.md).
 
-The final project summary and visualization insights are covered in the [📄 Main README FILE → ](README.MD).
+The final project summary and visualization insights are covered in the 
+* [📄 Main README FILE → ](README.MD).
 
 ---
