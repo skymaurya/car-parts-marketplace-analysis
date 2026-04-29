@@ -127,16 +127,16 @@ and suitable for **advanced SQL-based analysis and visualization**.
 
 ---
 
-## 📎 Note
+##  Note
 
 This document focuses only on the **data preparation stage**.
 
 For further details:
 
 - 👉 SQL Analysis → refer to 
-* [📄 SQL Analysis → ](SQL/sql_analysis_readme.md)
--  👉 Final insights & dashboards → refer to 
-* [📄 Main README FILE → ](README.MD)
+* [📄 SQL Analysis → ](../SQL/sql_analysis_readme.md)
+- 👉 Final insights & dashboards → refer to 
+* [📄 Main README FILE → ](../README.MD)
 
 ---
 
